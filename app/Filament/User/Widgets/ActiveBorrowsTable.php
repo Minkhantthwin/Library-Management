@@ -33,7 +33,8 @@ class ActiveBorrowsTable extends TableWidget
                     ->limit(40),
                 TextColumn::make('borrowed_at')
                     ->label('Borrowed On')
-                    ->date(),
+                    ->date()
+                    ->visibleFrom('sm'),
                 TextColumn::make('due_date')
                     ->label('Due Date')
                     ->date()

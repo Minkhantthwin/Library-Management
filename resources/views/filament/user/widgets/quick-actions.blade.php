@@ -2,21 +2,14 @@
     <x-filament::section heading="Quick Actions">
         <div class="space-y-3">
             <x-filament::link
-                href="#"
+                :href="\App\Filament\User\Resources\Books\BookResource::getUrl('index')"
                 icon="heroicon-o-magnifying-glass"
             >
-                Search Books
+                Browse Books
             </x-filament::link>
 
             <x-filament::link
-                href="#"
-                icon="heroicon-o-clipboard-document-list"
-            >
-                View All Borrows
-            </x-filament::link>
-
-            <x-filament::link
-                href="#"
+                :href="\App\Filament\User\Resources\Attendances\AttendanceResource::getUrl('index')"
                 icon="heroicon-o-clock"
             >
                 Attendance Log

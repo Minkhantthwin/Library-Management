@@ -11,9 +11,12 @@ use Illuminate\Support\Facades\Auth;
 
 class BorrowHistoryTable extends TableWidget
 {
-    protected int|string|array $columnSpan = 1;
+    protected int|string|array $columnSpan = [
+        'default' => 'full',
+        'md' => 1,
+    ];
 
-    protected static ?int $sort = 4;
+    protected static ?int $sort = 6;
 
     protected static ?string $heading = 'Recent Returns';
 
