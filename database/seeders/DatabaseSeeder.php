@@ -17,6 +17,17 @@ class DatabaseSeeder extends Seeder
     {
         $this->call([
             AdminSeeder::class,
+            AuthorSeeder::class,
+            CategorySeeder::class,
+        ]);
+
+        // Create student users
+        User::factory(10)->create();
+
+        $this->call([
+            BookSeeder::class,
+            BorrowSeeder::class,
+            AttendanceSeeder::class,
         ]);
     }
 }
