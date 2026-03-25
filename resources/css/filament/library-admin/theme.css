@@ -1,0 +1,45 @@
+:root {
+    --black-forest: #194212;
+    --pale-slate: #D1C9D1;
+    --pitch-black: #161511;
+    --red-ochre: #D33F05;
+}
+
+/* Auth page backgrounds */
+.fi-simple-layout {
+    background-color: var(--pale-slate) !important;
+}
+
+/* Auth card */
+.fi-simple-main-ctn {
+    background-color: #ffffff;
+    border: 1px solid var(--pale-slate);
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 24px rgba(22, 21, 17, 0.08);
+}
+
+/* Primary buttons */
+.fi-btn-primary {
+    background-color: var(--red-ochre) !important;
+    border-color: var(--red-ochre) !important;
+}
+
+.fi-btn-primary:hover {
+    background-color: #b83504 !important;
+    border-color: #b83504 !important;
+}
+
+/* Links */
+.fi-link {
+    color: var(--red-ochre) !important;
+}
+
+/* Sidebar */
+.fi-sidebar {
+    background-color: var(--black-forest) !important;
+}
+
+/* Top bar */
+.fi-topbar {
+    background-color: var(--pitch-black) !important;
+}
