@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\Books\Schemas;
 
+use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
@@ -56,6 +57,17 @@ class BookForm
                             ->required()
                             ->default(1)
                             ->minValue(0),
+                    ]),
+                Section::make('Cover Image')
+                    ->schema([
+                        FileUpload::make('cover_image')
+                            ->image()
+                            ->disk('public')
+                            ->directory('book-covers')
+                            ->visibility('public')
+                            ->imageEditor()
+                            ->maxSize(2048)
+                            ->acceptedFileTypes(['image/jpeg', 'image/png', 'image/webp', 'image/svg+xml']),
                     ]),
                 Section::make('Additional Info')
                     ->schema([
